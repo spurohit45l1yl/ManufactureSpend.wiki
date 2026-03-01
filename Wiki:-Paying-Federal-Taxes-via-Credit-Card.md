@@ -31,13 +31,25 @@ The primary goal is to ensure the **Value of Rewards > Cost of Fees**.
 
 This is the most common use case. Many high-value "Welcome Offers" require $4,000–$15,000 in spend within 3–6 months. A single tax payment can instantly secure bonuses worth $500–$2,000+.
 
-### B. Buying Points Cheaply
+## 2. Core Strategies for Profit
 
-If your card earns more than 1.75% (or 1.75x points), you are effectively "buying" points at a discount.
+### A. The "Sign-Up Bonus" (SUB) Strategy
 
-* **2x Points Card:** At a 1.75% fee, you are buying points at **0.875 cents each**.
-* **1.5x Points Card:** At a 1.75% fee, you are buying points at **1.17 cents each**.
-* *If you redeem these for travel at 2+ cents per point, you earn a significant profit.*
+The most profitable method. Large tax bills help you clear massive spending requirements in one transaction.
+
+* **2026 Top Picks:** * **Amex Business Platinum:** 200,000 points after $20k spend.
+* **Capital One Spark Cash Plus:** $2,000 bonus after $30k spend.
+* **Chase Sapphire Reserve:** 125,000 points after $6k spend.
+
+### B. The "Baseline Profit" Strategy
+
+If you aren't chasing a new bonus, use a card that earns more than the 1.75% fee.
+
+* **PayPal Mastercard:** 3% cash back when paying via PayPal (Net Profit: **1.25%**).
+* **US Bank Smartly:** Up to 4% cash back with qualifying assets (Net Profit: **2.25%**).
+* **2x Cards (Venture X, Citi Double Cash):** Net Profit: **~0.25%** (or high-value travel miles).
+
+
 
 ### C. Big Spend Bonuses & Elite Status
 
@@ -84,35 +96,6 @@ Many cards offer "milestone" rewards for reaching annual spend thresholds:
 
 Paying federal or state taxes with a credit card is a "power move" for travelers and cashback optimizers. By leveraging third-party processors, you can turn a tax liability into a high-value investment in points, miles, or cold hard cash.
 
-
-## 2. Core Strategies for Profit
-
-### A. The "Sign-Up Bonus" (SUB) Strategy
-
-The most profitable method. Large tax bills help you clear massive spending requirements in one transaction.
-
-* **2026 Top Picks:** * **Amex Business Platinum:** 200,000 points after $20k spend.
-* **Capital One Spark Cash Plus:** $2,000 bonus after $30k spend.
-* **Chase Sapphire Reserve:** 125,000 points after $6k spend.
-
-
-
-### B. The "Baseline Profit" Strategy
-
-If you aren't chasing a new bonus, use a card that earns more than the 1.75% fee.
-
-* **PayPal Mastercard:** 3% cash back when paying via PayPal (Net Profit: **1.25%**).
-* **US Bank Smartly:** Up to 4% cash back with qualifying assets (Net Profit: **2.25%**).
-* **2x Cards (Venture X, Citi Double Cash):** Net Profit: **~0.25%** (or high-value travel miles).
-
-### C. "Big Spend" Milestone Bonuses
-
-Use taxes to cross annual thresholds for perks:
-
-* **Hilton/Marriott:** Earn Free Night Certificates after $15k–$60k spend.
-* **American Airlines:** Earn "Loyalty Points" toward Executive Platinum status.
-
----
 
 ## 3. Advanced Logistics for Large Bills ($50k+)
 
