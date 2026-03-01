@@ -23,14 +23,6 @@ The IRS does not accept cards directly; you must use one of these authorized par
 * **Melio:** 2.9% fee (Business taxes only).
 * **PayPal:** Both main processors accept PayPal, which can be used to trigger 5% rotating categories (e.g., Chase Freedom Flex) or to potentially bypass higher business card fees.
 
-## 2. Core Strategies
-
-The primary goal is to ensure the **Value of Rewards > Cost of Fees**.
-
-### A. Meeting Minimum Spend Requirements
-
-This is the most common use case. Many high-value "Welcome Offers" require $4,000–$15,000 in spend within 3–6 months. A single tax payment can instantly secure bonuses worth $500–$2,000+.
-
 ## 2. Core Strategies for Profit
 
 ### A. The "Sign-Up Bonus" (SUB) Strategy
