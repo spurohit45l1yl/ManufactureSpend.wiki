@@ -81,27 +81,7 @@ If your tax bill exceeds your credit limit, use these "TC Tailwind" maneuvers:
 * **Interest:** Never pay taxes with a credit card if you cannot pay the statement in full. Interest rates (20%+) will immediately negate any rewards earned.
 * **Cash Advance:** IRS-authorized processors code these as **purchases**, not cash advances.
 
-## 5. FAQ
-
-* **Are fees tax-deductible?**
-* **Personal:** No (since the TCJA of 2017).
-* **Business:** Yes, processing fees for business tax payments remain deductible as a business expense.
-
-
-* **Do I need to mail a voucher?** No. If you pay online, the electronic record replaces the need for Paper Form 1040-V.
-* **How can I track payments?** You can verify that the IRS received your funds by checking your [[IRS Online Account](https://www.irs.gov/payments/view-your-tax-account)](https://www.irs.gov/payments/view-your-tax-account).
-
-
-
-4. **IRS Frequency Limits:** * **2 payments** per tax type (e.g., 1040) **per processor**.
-* Since there are two main processors, you can make **4 payments** total for one tax year.
-* **Joint Filers:** Double this by making 4 payments under the Primary SSN and 4 under the Secondary SSN.
-
-
-
----
-
-## 4. Niche Scenarios & Edge Cases
+## 4A. Niche Scenarios & Edge Cases
 
 ### The "Gift Card" Liquidation
 
@@ -120,9 +100,25 @@ Need $15k in spend but only owe $5k? You can pay the IRS $15,000.
 
 If your state portal is clunky or doesn't accept cards, use **Plastiq** (~2.9% fee). It's more expensive, but worth it if you are $2,000 away from a $1,500 sign-up bonus.
 
+## 5. FAQ
+
+* **Are fees tax-deductible?**
+* **Personal:** No (since the TCJA of 2017).
+* **Business:** Yes, processing fees for business tax payments remain deductible as a business expense.
+
+
+* **Do I need to mail a voucher?** No. If you pay online, the electronic record replaces the need for Paper Form 1040-V.
+* **How can I track payments?** You can verify that the IRS received your funds by checking your [[IRS Online Account](https://www.irs.gov/payments/view-your-tax-account)](https://www.irs.gov/payments/view-your-tax-account).
+
+
+
+4. **IRS Frequency Limits:** * **2 payments** per tax type (e.g., 1040) **per processor**.
+* Since there are two main processors, you can make **4 payments** total for one tax year.
+* **Joint Filers:** Double this by making 4 payments under the Primary SSN and 4 under the Secondary SSN.
+
 ---
 
-## 5. Summary Checklist
+## 6. Summary Checklist
 
 * [ ] **Verify Fees:** Check Pay1040 vs. ACI before clicking "Submit."
 * [ ] **Use PayPal:** Minimize fees for Amex or Business cards.
