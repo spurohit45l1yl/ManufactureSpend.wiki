@@ -43,8 +43,6 @@ If you aren't chasing a new bonus, use a card that earns more than the 1.75% fee
 * **US Bank Smartly:** Up to 4% cash back with qualifying assets (Net Profit: **2.25%**).
 * **2x Cards (Venture X, Citi Double Cash):** Net Profit: **~0.25%** (or high-value travel miles).
 
-
-
 ### C. Big Spend Bonuses & Elite Status
 
 Many cards offer "milestone" rewards for reaching annual spend thresholds:
@@ -58,7 +56,11 @@ Many cards offer "milestone" rewards for reaching annual spend thresholds:
 * *Annual Taxes (1040):* 2 payments per year.
 * *Estimated Taxes (1040-ES):* 2 payments per quarter.
 
-
+Step	Action	Why?
+1	Use Pay1040.com	It has the lowest fee (1.75%) for consumer cards.
+2	Use PayPal at checkout	If using an Amex or Business card, routing through PayPal often triggers the lower 1.75% fee instead of the higher ~2.9% business fee.
+3	Observe Frequency Limits	The IRS limits you to 2 payments per processor (Pay1040 and ACI) for "Current Year Tax Due." You can make 4 payments total.
+4	Joint Filer Trick	If married filing jointly, you can double your limits. Make 4 payments under the Primary SSN and 4 under the Secondary SSN.
 * **Joint Filers:** You can double your limits by making payments under the primary SSN and the secondary SSN separately (totaling 4+ payments per period).
 * **Overpayments:** If you overpay to meet a spend goal, the IRS will refund the excess via check or direct deposit after you file. **Note:** The processing fee is NOT refunded.
 
