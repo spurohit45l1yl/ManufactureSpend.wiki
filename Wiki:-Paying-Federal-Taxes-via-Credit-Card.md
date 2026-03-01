@@ -60,6 +60,16 @@ Many cards offer "milestone" rewards for reaching annual spend thresholds:
 * **Joint Filers:** You can double your limits by making payments under the primary SSN and the secondary SSN separately (totaling 4+ payments per period).
 * **Overpayments:** If you overpay to meet a spend goal, the IRS will refund the excess via check or direct deposit after you file. **Note:** The processing fee is NOT refunded.
 
+## 3A. Advanced Logistics for Large Bills ($50k+)
+
+If your tax bill exceeds your credit limit, use these "TC Tailwind" maneuvers:
+
+1. **Credit Limit Consolidation:** Ask your bank to move limits from an old, unused card to your "tax card."
+2. **Spend Power (Amex):** Use the "Check Spending Power" tool on charge cards. They often approve 5-6 figure payments if you have a history of on-time payments.
+3. **Credit Cycling:** Make a payment for your full limit, pay the bill immediately, and make a second payment once the credit clears.
+* *Warning: Do this sparingly to avoid "risk flags" from banks.*
+
+
 ## 4. Risks & Exclusions
 
 * **Ineligible Cards:** Some cards specifically **exclude** tax payments from earning rewards. Known examples include:
@@ -81,22 +91,6 @@ Many cards offer "milestone" rewards for reaching annual spend thresholds:
 * **Do I need to mail a voucher?** No. If you pay online, the electronic record replaces the need for Paper Form 1040-V.
 * **How can I track payments?** You can verify that the IRS received your funds by checking your [[IRS Online Account](https://www.irs.gov/payments/view-your-tax-account)](https://www.irs.gov/payments/view-your-tax-account).
 
----
-
-*Disclaimer: Tax laws and processor fees are subject to change. Always verify current rates at IRS.gov/payments before proceeding.*
-# Wiki: The Ultimate Guide to Profiting from Tax Payments
-
-Paying federal or state taxes with a credit card is a "power move" for travelers and cashback optimizers. By leveraging third-party processors, you can turn a tax liability into a high-value investment in points, miles, or cold hard cash.
-
-
-## 3. Advanced Logistics for Large Bills ($50k+)
-
-If your tax bill exceeds your credit limit, use these "TC Tailwind" maneuvers:
-
-1. **Credit Limit Consolidation:** Ask your bank to move limits from an old, unused card to your "tax card."
-2. **Spend Power (Amex):** Use the "Check Spending Power" tool on charge cards. They often approve 5-6 figure payments if you have a history of on-time payments.
-3. **Credit Cycling:** Make a payment for your full limit, pay the bill immediately, and make a second payment once the credit clears.
-* *Warning: Do this sparingly to avoid "risk flags" from banks.*
 
 
 4. **IRS Frequency Limits:** * **2 payments** per tax type (e.g., 1040) **per processor**.
