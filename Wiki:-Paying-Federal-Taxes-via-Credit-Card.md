@@ -1,64 +1,76 @@
 # Wiki: Paying Federal Taxes via Credit Card
 
-Paying taxes with a credit card is a popular strategy in the "points and miles" community. While the IRS does not accept credit card payments directly, they authorize third-party processors to do so for a fee. If the value of the rewards earned exceeds the processing fee, this can be a highly lucrative way to generate travel rewards or meet large spending requirements.
+Paying taxes with a credit card is a strategic move in the rewards community. While the IRS does not accept credit cards directly, they authorize third-party processors to do so for a fee. If your rewards exceed the fee, or if you are meeting a spending requirement, this can be highly profitable.
 
-## 1. Current Payment Processors and Fees (2024–2025)
+## 1. Current Payment Processors and Fees (2026 Edition)
 
-The IRS currently uses two primary processors. Fees are a percentage of the tax payment and are subject to change.
+The IRS currently uses two primary processors for direct payments. Fees vary based on the type of card used.
 
-| Processor | Credit Card Fee | Debit Card Fee | Notes |
+| Processor | Consumer Credit Fee | Business/Commercial Fee | Debit Card Fee |
 | --- | --- | --- | --- |
-| **Pay1040** | 1.87% | $2.50 | Often the lowest for consumer cards. |
-| **ACI Payments** | 1.98% | $2.20 | Reliable alternative. |
+| **Pay1040** | 1.75% | 2.89% | $2.15 |
+| **ACI Payments** | 1.85% | 2.95% | $2.10 |
 
-*Note: Fees are typically tax-deductible for business tax payments, further reducing the "net cost" of the points.*
+**Alternative Methods:**
 
-## 2. Why Pay Taxes with a Credit Card?
+* **Plastiq:** Charges ~2.99% + $1.49 fee. Useful for unlimited payments if you've hit the IRS per-processor limit.
+* **Melio:** 2.9% fee (Business taxes only).
+* **PayPal:** Both main processors accept PayPal, which can be used to trigger 5% rotating categories (e.g., Chase Freedom Flex) or to potentially bypass higher business card fees.
 
-The primary goal is to ensure the **Reward Value > Processing Fee**.
+## 2. Core Strategies
 
-* **Meeting Sign-up Bonuses:** Most new credit cards require $3,000–$15,000 in spend to trigger a "Welcome Offer." A single tax payment can often satisfy this requirement instantly.
-* **Earning "Big Spend" Bonuses:** Many cards offer extra perks at specific annual spend thresholds:
-* **Hotel Free Night Certificates:** (e.g., Hilton, Hyatt, Marriott cards).
-* **Elite Status:** (e.g., American Airlines Loyalty Points, Delta Medallion Qualification Dollars).
-* **Companion Passes:** (e.g., Southwest Companion Pass, British Airways Travel Together Ticket).
+The primary goal is to ensure the **Value of Rewards > Cost of Fees**.
 
+### A. Meeting Minimum Spend Requirements
 
-* **Buying Miles Cheaply:** If you earn 2 miles per dollar (2x) on a card with a 1.87% fee, you are essentially "buying" miles at ~0.93 cents each. If you redeem those miles for international Business Class (often valued at 2–4 cents each), you come out ahead.
+This is the most common use case. Many high-value "Welcome Offers" require $4,000–$15,000 in spend within 3–6 months. A single tax payment can instantly secure bonuses worth $500–$2,000+.
 
-## 3. Important Rules and Limits
+### B. Buying Points Cheaply
 
-The IRS imposes strict limits on how many times you can pay via credit card:
+If your card earns more than 1.75% (or 1.75x points), you are effectively "buying" points at a discount.
 
-* **Frequency:** Generally limited to **two payments per tax period** per processor.
+* **2x Points Card:** At a 1.75% fee, you are buying points at **0.875 cents each**.
+* **1.5x Points Card:** At a 1.75% fee, you are buying points at **1.17 cents each**.
+* *If you redeem these for travel at 2+ cents per point, you earn a significant profit.*
+
+### C. Big Spend Bonuses & Elite Status
+
+Many cards offer "milestone" rewards for reaching annual spend thresholds:
+
+* **Hotel:** Free Night Certificates (e.g., Hilton, Hyatt, Marriott).
+* **Airline:** Elite status (e.g., American Airlines Loyalty Points, Delta MQDs) or Companion Passes.
+
+## 3. Important IRS Rules & Limits
+
+* **Frequency Limits:** Generally, the IRS limits you to **two payments per tax period** per processor.
 * *Annual Taxes (1040):* 2 payments per year.
 * *Estimated Taxes (1040-ES):* 2 payments per quarter.
 
 
-* **Joint Filers:** If filing jointly, you can double the limit by making two payments under the primary SSN and two under the secondary SSN (though ensure the total matches your liability).
-* **Overpayments:** If you intentionally overpay your taxes to meet a spend goal, the IRS will refund the excess via check or direct deposit after you file your return. Note that the **processing fee is not refunded**.
+* **Joint Filers:** You can double your limits by making payments under the primary SSN and the secondary SSN separately (totaling 4+ payments per period).
+* **Overpayments:** If you overpay to meet a spend goal, the IRS will refund the excess via check or direct deposit after you file. **Note:** The processing fee is NOT refunded.
 
-## 4. Top Card Strategies
+## 4. Risks & Exclusions
 
-* **The "2% Back" Strategy:** Cards like the *Citi Double Cash* or *Capital One Venture X* earn 2% (or 2x) on everything. With a fee of ~1.87%, you earn a small profit or high-value transferable miles at a low cost.
-* **The "Status Boost" Strategy:** Using American Airlines or Delta cards to pay large tax bills can jumpstart or secure elite status for the following year.
-* **The "New Card" Strategy:** If you have a large tax bill, apply for a high-value business card (like a *Chase Ink Business* card) immediately before tax season to easily hit the high minimum spend.
+* **Ineligible Cards:** Some cards specifically **exclude** tax payments from earning rewards. Known examples include:
+* Robinhood Gold Card
+* Bilt 2.0 (Blue, Obsidian, Palladium)
+* US Bank Smartly Visa (excludes for bonus tiers)
 
-## 5. Step-by-Step Instructions
 
-1. **Calculate your liability:** Determine exactly how much you owe or want to pay.
-2. **Choose your card:** Select the card that provides the best return (Welcome Bonus > Status/Threshold Spend > Base Rewards).
-3. **Visit the processor:** Go to [[Pay1040.com](https://www.pay1040.com/)](https://www.pay1040.com) or [[ACIpaymentsinc.com](https://www.google.com/search?q=https://www.acipaymentsinc.com)](https://www.google.com/search?q=https://www.acipaymentsinc.com).
-4. **Select the Tax Form:** Ensure you select the correct form (e.g., "1040 Current Tax Return" for April filings or "1040-ES" for quarterly estimates).
-5. **Verify Information:** Double-check your SSN and the tax year.
-6. **Keep Receipts:** Save the confirmation number provided by the processor for your tax records.
+* **Interest:** Never pay taxes with a credit card if you cannot pay the statement in full. Interest rates (20%+) will immediately negate any rewards earned.
+* **Cash Advance:** IRS-authorized processors code these as **purchases**, not cash advances.
 
-## 6. Risks and Warnings
+## 5. FAQ
 
-* **Interest Charges:** Never pay taxes with a credit card if you cannot pay the credit card bill in full immediately. Interest rates (20%+) will instantly dwarf any rewards earned.
-* **Credit Utilization:** A very large tax payment might max out your credit limit, temporarily lowering your credit score until the bill is paid.
-* **Cash Advance Risk:** While rare, ensure your card issuer treats the payment as a "purchase" and not a "cash advance." (The authorized IRS processors listed above are almost always coded as purchases).
+* **Are fees tax-deductible?**
+* **Personal:** No (since the TCJA of 2017).
+* **Business:** Yes, processing fees for business tax payments remain deductible as a business expense.
+
+
+* **Do I need to mail a voucher?** No. If you pay online, the electronic record replaces the need for Paper Form 1040-V.
+* **How can I track payments?** You can verify that the IRS received your funds by checking your [[IRS Online Account](https://www.irs.gov/payments/view-your-tax-account)](https://www.irs.gov/payments/view-your-tax-account).
 
 ---
 
-*Disclaimer: Tax laws and processor fees change frequently. Always verify the current rates at IRS.gov before making a payment.*
+*Disclaimer: Tax laws and processor fees are subject to change. Always verify current rates at IRS.gov/payments before proceeding.*
