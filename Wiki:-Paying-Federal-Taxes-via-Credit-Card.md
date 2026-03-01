@@ -2,6 +2,8 @@
 
 Paying taxes with a credit card is a strategic move in the rewards community. While the IRS does not accept credit cards directly, they authorize third-party processors to do so for a fee. If your rewards exceed the fee, or if you are meeting a spending requirement, this can be highly profitable.
 
+[Original Link](https://frequentmiler.com/pay-taxes-via-credit-card/)
+
 ## 1. Current Payment Processors and Fees (2026 Edition)
 
 The IRS currently uses two primary processors for direct payments. Fees vary based on the type of card used.
