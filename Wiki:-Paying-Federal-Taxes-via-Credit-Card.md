@@ -67,7 +67,6 @@ Step | Action | Why?
 3 | Observe Frequency Limits | The IRS limits you to 2 payments per processor (Pay1040 and ACI) for "Current Year Tax Due." You can make 4 payments total.
 4 | Joint Filer Trick | If married filing jointly, you can double your limits. Make 4 payments under the Primary SSN and 4 under the Secondary SSN.
 
-</body></html>
 
 ## 3A. Advanced Logistics for Large Bills ($50k+)
 
