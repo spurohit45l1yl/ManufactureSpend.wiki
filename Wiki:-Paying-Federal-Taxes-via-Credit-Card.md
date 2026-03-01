@@ -4,14 +4,18 @@ Paying taxes with a credit card is a strategic move in the rewards community. Wh
 
 [Original Link](https://frequentmiler.com/pay-taxes-via-credit-card/)
 
-## 1. Current Payment Processors and Fees (2026 Edition)
+## 1. 2026 Payment Processors & Fees
 
-The IRS currently uses two primary processors for direct payments. Fees vary based on the type of card used.
+The IRS does not accept cards directly; you must use one of these authorized partners. Fees are current as of **February 2026**.
 
-| Processor | Consumer Credit Fee | Business/Commercial Fee | Debit Card Fee |
+| Processor | Consumer Credit | Business/Amex | Debit Card |
 | --- | --- | --- | --- |
-| **Pay1040** | 1.75% | 2.89% | $2.15 |
-| **ACI Payments** | 1.85% | 2.95% | $2.10 |
+| **Pay1040** | **1.75%** | **2.59% - 2.89%*** | **$2.15 (flat)** |
+| **ACI Payments** | **1.85%** | **2.95%** | **$2.10 (flat)** |
+
+> ***Pro-Tip (The PayPal Bypass):** If you use a Business card or Amex, the fee often jumps. However, checking out via **PayPal** on these sites usually triggers the lower "Consumer/Digital Wallet" fee (1.75%–1.85%), even if the underlying card is a Business Amex.
+
+---
 
 **Alternative Methods:**
 
@@ -80,18 +84,6 @@ Many cards offer "milestone" rewards for reaching annual spend thresholds:
 
 Paying federal or state taxes with a credit card is a "power move" for travelers and cashback optimizers. By leveraging third-party processors, you can turn a tax liability into a high-value investment in points, miles, or cold hard cash.
 
-## 1. 2026 Payment Processors & Fees
-
-The IRS does not accept cards directly; you must use one of these authorized partners. Fees are current as of **February 2026**.
-
-| Processor | Consumer Credit | Business/Amex | Debit Card |
-| --- | --- | --- | --- |
-| **Pay1040** | **1.75%** | **2.59% - 2.89%*** | **$2.15 (flat)** |
-| **ACI Payments** | **1.85%** | **2.95%** | **$2.10 (flat)** |
-
-> ***Pro-Tip (The PayPal Bypass):** If you use a Business card or Amex, the fee often jumps. However, checking out via **PayPal** on these sites usually triggers the lower "Consumer/Digital Wallet" fee (1.75%–1.85%), even if the underlying card is a Business Amex.
-
----
 
 ## 2. Core Strategies for Profit
 
