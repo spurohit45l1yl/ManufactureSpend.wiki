@@ -2,4 +2,4 @@ Welcome to the ManufactureSpend wiki!
 
 Federal tax 
 
-https://github.com/spurohit45l1yl/ManufactureSpend/wiki/Wiki:-Paying-Federal-Taxes-via-Credit-Card
+* [Payment Strategy](https://github.com/spurohit45l1yl/ManufactureSpend/wiki/Wiki:-Paying-Federal-Taxes-via-Credit-Card)
